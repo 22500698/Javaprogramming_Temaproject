@@ -4,6 +4,12 @@
 # Title of the project
 Review management System
 
+# Youtube Link
+https://www.youtube.com/watch?v=TdJxexxmVTw
+
+# Class and Interface UML Diagram
+[./teamproject/pdf/자바 프로그래밍_UML.pdf]
+
 # the description of it within one paragraph
 The project is review management system where users can create, read, update, and delete reviews.
 
